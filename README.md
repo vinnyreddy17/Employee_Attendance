@@ -10,6 +10,7 @@ It helps to register, login, punch-in, punch-out, fetching working-hours of an e
 ## How to run this project
 
 git clone https://github.com/vinnyreddy17/Employee_Attendance.git
+<br>
 python manage.py runserver
 
 ## Testing APIEndpoints
