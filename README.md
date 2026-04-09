@@ -16,6 +16,7 @@ python manage.py runserver
 
 ## LOGIN API
   POST http://127.0.0.1:8000/api/login/
+  <br>
   JSON
   {
     "username" : "pandu_123",
@@ -24,6 +25,7 @@ python manage.py runserver
 
 ## PUNCH-IN API
    POST http://127.0.0.1:8000/api/punch-in/
+  <br>
    JSON
    {
      "user_id" : 3
@@ -31,6 +33,7 @@ python manage.py runserver
 
 ## PUNCH-OUT API
   POST http://127.0.0.1:8000/api/punch-out/
+  <br>
   JSON
   {
     "user_id" : 3
